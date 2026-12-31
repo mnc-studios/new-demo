@@ -71,7 +71,7 @@
       limb([[k * .12, hipY + bob], [(k * .12 + fx) / 2 + (walk === null ? .01 : .07), -.55 - lift * .6], [fx, -.12 - lift]], c, .225); blob(fx + (back ? .02 : .06), -.045 - lift, .15, .085, shoe); }
     g.translate(0, bob + breathe); if (sit) g.translate(0, .96);
     // arms
-    const sleeve = L.sleeve || top, arm = (sx, u, v, c, w) => { const e = [sx + Math.sin(u) * .38, -1.72 + Math.cos(u) * .38], h = [e[0] + Math.sin(v) * .36, e[1] + Math.cos(v) * .36]; blob(h[0], h[1], .088, .088, w ? dk(skin, .12) : skin); limb([[sx, -1.72], e, [e[0] + (h[0] - e[0]) * .8, e[1] + (h[1] - e[1]) * .8]], c, .18); return h; };
+    const sleeve = L.sleeve || top, arm = (sx, u, v, c, w) => { const e = [sx + Math.sin(u) * .38, -1.72 + Math.cos(u) * .38], h = [e[0] + Math.sin(v) * .36, e[1] + Math.cos(v) * .36]; blob(h[0], h[1], .088, .088, w ? dk(skin, .12) : skin); if (L.short) { limb([e, h], w ? dk(skin, .12) : skin, .135); limb([[sx, -1.72], e], L.short, .19); limb([[sx + (e[0] - sx) * .86, -1.72 + (e[1] + 1.72) * .86], e], c, .2); } else limb([[sx, -1.72], e, [e[0] + (h[0] - e[0]) * .8, e[1] + (h[1] - e[1]) * .8]], c, .18); return h; };
     const held = Math.abs(A[3]) > .9 && Math.abs(A[3]) < 2; let hb, ha;
     if (!back && L.kit === 'pack') shape([[-.4, -1.75], [-.2, -1.85], [-.2, -1.1], [-.42, -1.1]], dk(CORAL, .15));
     if (back && (held || L.kit === 'laptop' || L.kit === 'tablet')) hb = arm(-.28, A[2], A[3], dk(sleeve, .16), 1);
@@ -81,6 +81,7 @@
     if (L.skirt && !sit) shape([[-.24, -1.2], [.24, -1.2], [wide, hem], [0, hem + .1, -wide, hem]], legs);
     const torso = () => { const hh = L.skirt ? -1.1 : hem, ww = L.skirt ? .26 : wide; g.beginPath(); g.moveTo(-.16, -1.9); g.quadraticCurveTo(-.36, -1.88, -.36, -1.68); g.quadraticCurveTo(-.29, -1.35, -ww, hh); g.quadraticCurveTo(0, hh + .1, ww, hh); g.quadraticCurveTo(.29, -1.35, .36, -1.68); g.quadraticCurveTo(.36, -1.88, .16, -1.9); g.closePath(); };
     torso(); g.fillStyle = top; g.fill();
+    if (L.stripes) { g.save(); torso(); g.clip(); g.fillStyle = L.stripes; for (const v of [-.41, -.205, 0, .205, .41]) g.fillRect(v - .052, -2, .104, 1.2); g.restore(); }   // vertical stripes
     limb([[0, -1.8], [0, -2.02]], dk(skin, .14), .17);
     if (!back) {
       if (L.style === 'suit' || L.coat) { shape([[-.13, -1.91], [.13, -1.91], [.02, -1.38]], L.shirt || WHITE); if (L.tie) shape([[-.035, -1.84], [.045, -1.84], [.055, -1.55], [.01, -1.46], [-.03, -1.55]], L.tie); g.strokeStyle = dk(top, .4); g.lineWidth = .03; g.beginPath(); g.moveTo(X(.02), -1.38); g.lineTo(X(.02), hem + .04); g.stroke(); }
@@ -142,7 +143,7 @@
     { top: '#3E4F78', style: 'suit', shirt: '#CDEFF3', legs: '#3E4F78', skin: SKIN[3], hair: INKS[0], hs: 'short', kit: 'laptop' },
     { top: '#A99BEF', legs: NAVY, skirt: 1, skin: SKIN[0], hair: INKS[3], hs: 'bun', kit: 'badge' }
   ].map((c, id) => ({ id, ...c }));
-  const NEWCOMER = { id: 20, top: '#1FB8C4', style: 'hoodie', legs: NAVY, skin: SKIN[2], hair: INKS[1], hs: 'tail', kit: 'pack' }, INTRUDER = { id: 21, top: CORAL, style: 'hoodie', legs: '#7A2417', shoe: NAVY, skin: SKIN[1], hs: 'mask', hair: '#7A2417' };
+  const NEWCOMER = { id: 20, top: '#FFD200', stripes: '#15151A', short: '#15151A', legs: '#15151A', shoe: '#FFD200', skin: SKIN[1], hair: INKS[1], hs: 'short', beard: 1 }, INTRUDER = { id: 21, top: CORAL, style: 'hoodie', legs: '#7A2417', shoe: NAVY, skin: SKIN[1], hs: 'mask', hair: '#7A2417' };
   const builder = (id, more) => ({ ...CREW[id], style: 'vest', top: '#FFC845', sleeve: '#CDEFF3', legs: NAVY, coat: 0, skirt: 0, headset: 0, hat: WHITE, kit: '', ...more });
   const work = L => L.kit === 'laptop' || L.kit === 'tablet' || L.kit === 'plan' ? 'hold' : 'idle';
   const label = (txt, x, y, z, c, o = {}) => {

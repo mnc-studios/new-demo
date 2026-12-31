@@ -235,7 +235,7 @@ home = head("MNC Studios | Cybersecurity consultancy", f"MNC Studios is a cybers
  scene("lilac", '''<div class="txt"><h2>Add vetted people to your team, fast.</h2>
     <p>Vetted engineers, architects and QA who join your team on contract, interim or permanent terms.</p>
     <div class="acts">''' + opener("staff-augmentation","Staff Augmentation") + '''</div></div>''',
-    "team", alt="A grid of people with one empty place. A new colleague parachutes in and fills it."),
+    "team", alt="A grid of people with one empty place. A new colleague in a black and yellow striped shirt parachutes in and fills it."),
  more("staff-augmentation","lilac"),
  scene("white", '''<div class="txt wide"><h2>From first call to secure delivery.</h2></div>
   <canvas class="strip" data-scene="steps" role="img" aria-label="Loose blocks become an ordered plan, then a finished cube."></canvas>
@@ -265,7 +265,7 @@ DETAIL = [
   ["Project and programme management","Solution and enterprise architecture","Gap analysis","Cloud and hybrid design","Scalable roadmaps","Stakeholder alignment","Agile coaching and digital transformation","DevOps and cloud enablement"],"Outlines on a blueprint rise into buildings."),
  ("staff-augmentation","lilac","team","Staff Augmentation","Add vetted people to your team, fast.",
   "One specialist or a full squad, drawn from our international talent pool and embedded with your team, on the engagement model that suits you.",
-  ["Engineers, PMs, architects and QA","Contract, interim and permanent roles","Embedded consultants","Global talent pool with offshore and nearshore options","Flexible engagement models"],"A new colleague fills the empty place in a team."),
+  ["Engineers, PMs, architects and QA","Contract, interim and permanent roles","Embedded consultants","Global talent pool with offshore and nearshore options","Flexible engagement models"],"A new colleague in a black and yellow striped shirt fills the empty place in a team."),
  ("digital-marketing","white","bars","Digital Marketing &amp; Visibility","Help the right people find your product.",
   '<span data-guess>Web strategy and performance marketing for technology businesses.</span>',
   ["Web strategy","SEO and site performance","Paid campaign management","Analytics and attribution"],"Six blocks growing taller."),

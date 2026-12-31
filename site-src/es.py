@@ -121,7 +121,7 @@ TEXT = {
  "Stakeholder alignment": "Alineación de las partes interesadas",
  "Agile coaching and digital transformation": "Coaching ágil y transformación digital",
  "DevOps and cloud enablement": "Adopción de DevOps y de la nube",
- "A new colleague fills the empty place in a team.": "Alguien nuevo ocupa el lugar vacío de un equipo.",
+ "A new colleague in a black and yellow striped shirt fills the empty place in a team.": "Un nuevo colega con camiseta a rayas negras y amarillas ocupa el lugar vacío de un equipo.",
  "One specialist or a full squad, drawn from our international talent pool and embedded with your team, on the engagement model that suits you.":
  "Un especialista o un equipo completo de nuestra red internacional de talento, integrado en su equipo con el modelo de colaboración que mejor le convenga.",
  "Engineers, PMs, architects and QA": "Ingenieros, PM, arquitectos y QA",
@@ -192,7 +192,7 @@ TEXT.update({
  "A security leader climbs a staircase of blocks, from risk to roadmap to board, and reaches the flag while the team cheers.": "Una líder de seguridad sube una escalera de bloques, del riesgo a la hoja de ruta y a la dirección, y llega a la bandera mientras el equipo celebra.",
  "A security leader climbs a staircase of blocks to a flag.": "Una líder de seguridad sube una escalera de bloques hasta una bandera.",
  "Outlines on a blueprint rise into finished buildings, watched by a crew in hard hats.": "Los trazos de un plano se levantan hasta convertirse en edificios terminados, ante un equipo con cascos de obra.",
- "A grid of people with one empty place. A new colleague parachutes in and fills it.": "Una cuadrícula de personas con un lugar vacío. Una nueva colega llega en paracaídas y lo ocupa.",
+ "A grid of people with one empty place. A new colleague in a black and yellow striped shirt parachutes in and fills it.": "Una cuadrícula de personas con un lugar vacío. Un nuevo colega con camiseta a rayas negras y amarillas llega en paracaídas y lo ocupa.",
  "Application security": "Seguridad de aplicaciones",
  "We attack your systems the way a real intruder would, then show you what to fix first.": "Atacamos sus sistemas como lo haría un intruso real y le mostramos qué corregir primero.",
  "We look for flaws in the software you build and buy, from the code to the running product.": "Buscamos fallos en el software que usted desarrolla o compra, desde el código hasta el producto en uso.",
